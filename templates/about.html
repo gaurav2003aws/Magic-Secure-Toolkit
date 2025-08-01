@@ -1,0 +1,368 @@
+
+{% extends "base.html" %}
+
+{% block title %}About - Magic Secure Toolkit{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12 text-center mb-5">
+        <h1 class="display-4 fw-bold text-primary">
+            <i class="fas fa-info-circle me-3"></i>
+            About Magic Secure Toolkit
+        </h1>
+        <p class="lead text-muted">
+            Your comprehensive security analysis platform powered by AI
+        </p>
+    </div>
+</div>
+
+<!-- Application Overview -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card border-0 bg-gradient">
+            <div class="card-body p-4">
+                <h3 class="text-center mb-4">What is Magic Secure Toolkit?</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="lead">
+                            Magic Secure Toolkit is a cutting-edge web application that provides comprehensive security analysis tools. 
+                            Built with modern web technologies and powered by API Ninjas, it offers real-time security assessments 
+                            for URLs, domains, IP addresses, and email addresses.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Real-time security analysis</li>
+                            <li><i class="fas fa-check text-success me-2"></i>AI-powered threat detection</li>
+                            <li><i class="fas fa-check text-success me-2"></i>User-friendly interface</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mobile responsive design</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <div class="p-4 bg-light rounded">
+                            <i class="fas fa-shield-alt fa-5x text-primary mb-3"></i>
+                            <h5>Secure & Reliable</h5>
+                            <p class="text-muted">Your data is processed securely and never stored</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Tool Details Section -->
+<div class="row">
+    <div class="col-12">
+        <h2 class="text-center mb-5">Security Tools Guide</h2>
+    </div>
+</div>
+
+<!-- URL Detector Tool -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-danger text-white">
+                <h4 class="mb-0">
+                    <i class="fas fa-link me-2"></i>
+                    URL Security Detector
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="text-danger mb-3">How to Use:</h5>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Navigate to URL Detector:</strong>
+                                <br>Click on "URL Detector" in the navigation menu
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Enter URL:</strong>
+                                <br>Type or paste the URL you want to analyze (e.g., "example.com")
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Click Analyze:</strong>
+                                <br>Hit the "Analyze URL" button to start the security scan
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Review Results:</strong>
+                                <br>Get detailed security assessment with risk levels and recommendations
+                            </li>
+                        </ol>
+                        <div class="mt-3">
+                            <h6 class="text-secondary">Features:</h6>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-shield-alt text-success me-2"></i>Domain reputation analysis</li>
+                                <li><i class="fas fa-eye text-info me-2"></i>Threat pattern recognition</li>
+                                <li><i class="fas fa-globe text-primary me-2"></i>Geographic location data</li>
+                                <li><i class="fas fa-exclamation-triangle text-warning me-2"></i>Risk scoring system</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3 h-100 d-flex align-items-center justify-content-center">
+                            <div class="text-center">
+                                <div class="border rounded p-4 bg-white shadow-sm">
+                                    <h6 class="text-muted mb-3">Sample Analysis</h6>
+                                    <div class="mb-2">
+                                        <span class="badge bg-success">Safe Domain</span>
+                                        <span class="badge bg-info">Verified SSL</span>
+                                    </div>
+                                    <p class="small text-muted mb-0">google.com</p>
+                                    <div class="progress mt-2" style="height: 8px;">
+                                        <div class="progress-bar bg-success" style="width: 95%"></div>
+                                    </div>
+                                    <small class="text-success">Trust Score: 95%</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Domain Lookup Tool -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">
+                    <i class="fas fa-globe me-2"></i>
+                    Domain Lookup Tool
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="text-success mb-3">How to Use:</h5>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Access Domain Lookup:</strong>
+                                <br>Click "Domain Lookup" from the main navigation
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Enter Domain Name:</strong>
+                                <br>Type the domain without protocol (e.g., "example.com")
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Submit Query:</strong>
+                                <br>Click "Check Domain" to retrieve information
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Analyze Results:</strong>
+                                <br>Review availability status and registration details
+                            </li>
+                        </ol>
+                        <div class="mt-3">
+                            <h6 class="text-secondary">What You'll Get:</h6>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i>Domain availability status</li>
+                                <li><i class="fas fa-calendar text-info me-2"></i>Registration information</li>
+                                <li><i class="fas fa-server text-primary me-2"></i>DNS server details</li>
+                                <li><i class="fas fa-shield-alt text-warning me-2"></i>Security assessment</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3 h-100 d-flex align-items-center justify-content-center">
+                            <div class="text-center">
+                                <div class="border rounded p-4 bg-white shadow-sm">
+                                    <h6 class="text-muted mb-3">Domain Status Example</h6>
+                                    <div class="mb-3">
+                                        <i class="fas fa-globe fa-2x text-success"></i>
+                                    </div>
+                                    <p class="small mb-1"><strong>Domain:</strong> mysite.com</p>
+                                    <p class="small mb-1"><strong>Status:</strong> <span class="text-danger">Available</span></p>
+                                    <p class="small mb-1"><strong>TLD:</strong> .com</p>
+                                    <div class="mt-2">
+                                        <span class="badge bg-success">Ready to Register</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- IP Lookup Tool -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0">
+                    <i class="fas fa-map-marker-alt me-2"></i>
+                    IP Address Lookup
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="text-info mb-3">How to Use:</h5>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Navigate to IP Lookup:</strong>
+                                <br>Select "IP Lookup" from the navigation menu
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Input IP Address:</strong>
+                                <br>Enter IPv4 or IPv6 address (e.g., "8.8.8.8")
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Start Analysis:</strong>
+                                <br>Click "Lookup IP" to begin geographical analysis
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Explore Data:</strong>
+                                <br>Review location, ISP, and network information
+                            </li>
+                        </ol>
+                        <div class="mt-3">
+                            <h6 class="text-secondary">Information Provided:</h6>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-map-marker-alt text-danger me-2"></i>Geographic location</li>
+                                <li><i class="fas fa-building text-info me-2"></i>ISP and organization</li>
+                                <li><i class="fas fa-clock text-warning me-2"></i>Timezone information</li>
+                                <li><i class="fas fa-globe text-success me-2"></i>Country and region data</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3 h-100 d-flex align-items-center justify-content-center">
+                            <div class="text-center">
+                                <div class="border rounded p-4 bg-white shadow-sm">
+                                    <h6 class="text-muted mb-3">IP Analysis Sample</h6>
+                                    <div class="mb-3">
+                                        <i class="fas fa-map-marker-alt fa-2x text-info"></i>
+                                    </div>
+                                    <p class="small mb-1"><strong>IP:</strong> 8.8.8.8</p>
+                                    <p class="small mb-1"><strong>Location:</strong> Mountain View, CA</p>
+                                    <p class="small mb-1"><strong>ISP:</strong> Google LLC</p>
+                                    <p class="small mb-1"><strong>Country:</strong> United States</p>
+                                    <div class="mt-2">
+                                        <span class="badge bg-info">Public DNS</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Email Validator Tool -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-warning text-dark">
+                <h4 class="mb-0">
+                    <i class="fas fa-envelope me-2"></i>
+                    Email Address Validator
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5 class="text-warning mb-3">How to Use:</h5>
+                        <ol class="list-group list-group-numbered list-group-flush">
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Go to Email Validator:</strong>
+                                <br>Click "Email Validator" in the main menu
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Enter Email Address:</strong>
+                                <br>Type the email you want to validate (e.g., "user@example.com")
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Run Validation:</strong>
+                                <br>Hit "Validate Email" to start comprehensive checking
+                            </li>
+                            <li class="list-group-item border-0 ps-0">
+                                <strong>Review Security Report:</strong>
+                                <br>Check validation results and security recommendations
+                            </li>
+                        </ol>
+                        <div class="mt-3">
+                            <h6 class="text-secondary">Validation Checks:</h6>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Email format validation</li>
+                                <li><i class="fas fa-server text-info me-2"></i>MX record verification</li>
+                                <li><i class="fas fa-trash text-danger me-2"></i>Disposable email detection</li>
+                                <li><i class="fas fa-shield-alt text-warning me-2"></i>Security risk assessment</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3 h-100 d-flex align-items-center justify-content-center">
+                            <div class="text-center">
+                                <div class="border rounded p-4 bg-white shadow-sm">
+                                    <h6 class="text-muted mb-3">Validation Result</h6>
+                                    <div class="mb-3">
+                                        <i class="fas fa-envelope fa-2x text-warning"></i>
+                                    </div>
+                                    <p class="small mb-1"><strong>Email:</strong> user@gmail.com</p>
+                                    <p class="small mb-1"><strong>Format:</strong> <span class="text-success">Valid</span></p>
+                                    <p class="small mb-1"><strong>MX Record:</strong> <span class="text-success">Found</span></p>
+                                    <p class="small mb-1"><strong>Type:</strong> Personal Email</p>
+                                    <div class="mt-2">
+                                        <span class="badge bg-success">Verified</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Technology Stack -->
+<div class="row">
+    <div class="col-12">
+        <div class="card border-0 bg-dark text-light">
+            <div class="card-body">
+                <h3 class="text-center mb-4">Technology Stack</h3>
+                <div class="row text-center">
+                    <div class="col-md-4 mb-3">
+                        <i class="fab fa-python fa-3x mb-2"></i>
+                        <h5>Flask</h5>
+                        <p class="small">Python web framework</p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="fab fa-bootstrap fa-3x mb-2"></i>
+                        <h5>Bootstrap 5</h5>
+                        <p class="small">Responsive design</p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="fas fa-magic fa-3x mb-2"></i>
+                        <h5>AI Technology</h5>
+                        <p class="small">Smart analysis</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- Footer Section -->
+<div class="row mt-5">
+    <div class="col-12">
+        <div class="text-center p-4 bg-primary text-white rounded">
+            <h4 class="mb-3">
+                <i class="fas fa-shield-alt me-2"></i>
+                Magic Secure Toolkit - Powered by NGJ Group
+            </h4>
+            <p class="mb-0">
+                Professional security analysis tools for modern web applications
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
